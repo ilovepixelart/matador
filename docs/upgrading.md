@@ -2,6 +2,12 @@
 
 Breaking changes by release, newest first, each with what to do about it.
 
+## 1.0.8
+
+No migration is required. This release declares Python 3.14 support and adds
+installed-wheel checks. Contributors running Redis tests must set `REDIS_URL`
+to a dedicated test instance.
+
 ## 1.0.7
 
 Nothing breaks. Two fixes.
