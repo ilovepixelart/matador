@@ -33,6 +33,14 @@
         "Topic :: System :: Monitoring",
         "Typing :: Typed"
       ]
+    },
+    {
+      "scenario": "import_surface",
+      "key": "version",
+      "pr": 119,
+      "change": "The installed package reports the new patch version.",
+      "published": "1.0.7",
+      "candidate": "1.0.8"
     }
   ]
 }
